@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Naval Training Portal</title><link rel="stylesheet" href="css/style.css"><script defer src="js/app.js"></script></head>
+<body class="app-page">
+  <aside class="sidebar">
+    <a class="brand side-brand" href="dashboard.html"><img src="assets/nigerian-navy-logo.png" alt=""><span>NAVAL TRAINING<small>PORTAL · DEMO</small></span></a>
+    <p class="side-label">WORKSPACE</p><a class="side-link active" href="dashboard.html">▦ &nbsp; Overview</a><a class="side-link" href="#courses">▤ &nbsp; Courses</a><a class="side-link" href="#trainees">♙ &nbsp; Trainees</a><a class="side-link" href="#certificates">✧ &nbsp; Certificates</a>
+    <div class="sidebar-bottom"><span class="demo-dot"></span> Demo environment <a class="side-link logout-link" href="logout.html">↪ &nbsp; Log out</a></div>
+  </aside>
+  <main class="main-content">
+    <header class="dash-header"><div><span class="eyebrow">TRAINING ADMINISTRATION</span><h1>Overview</h1><p class="muted">Welcome back, Administrator.</p></div><a class="user-chip" href="logout.html"><span class="avatar">A</span><span>Administrator<small>Demo account</small></span>⌄</a></header>
+    <section class="notice"><b>DEMO DATA</b><span>This portal uses sample records stored in your browser. It is not connected to any official military system.</span></section>
+    <section class="stats">
+      <article class="stat-card"><span class="stat-icon">▤</span><p>Available courses</p><strong>08</strong><small class="positive">Across 3 categories</small></article>
+      <article class="stat-card"><span class="stat-icon">♙</span><p>Registered trainees</p><strong>124</strong><small>Sample records</small></article>
+      <article class="stat-card"><span class="stat-icon">✓</span><p>Completed courses</p><strong>86</strong><small class="positive">69% completion</small></article>
+      <article class="stat-card"><span class="stat-icon">✧</span><p>Certificates issued</p><strong>72</strong><small>Sample records</small></article>
+    </section>
+    <section class="content-grid">
+      <article class="content-card" id="courses"><div class="section-heading"><div><span class="eyebrow">LEARNING CATALOGUE</span><h2>Training courses</h2></div><span class="subtle-tag">Sample list</span></div>
+        <div class="table-wrap"><table><thead><tr><th>COURSE</th><th>DURATION</th><th>STATUS</th></tr></thead><tbody>
+          <tr><td><b>Leadership Fundamentals</b><small>Professional development</small></td><td>4 weeks</td><td><span class="status ongoing">Ongoing</span></td></tr>
+          <tr><td><b>Workplace Safety</b><small>Safety and compliance</small></td><td>2 weeks</td><td><span class="status open">Open</span></td></tr>
+          <tr><td><b>Computer Literacy</b><small>Digital skills</small></td><td>3 weeks</td><td><span class="status complete">Completed</span></td></tr>
+          <tr><td><b>Communication Skills</b><small>Professional development</small></td><td>2 weeks</td><td><span class="status open">Open</span></td></tr>
+        </tbody></table></div>
+      </article>
+      <article class="content-card" id="trainees"><div class="section-heading"><div><span class="eyebrow">PARTICIPATION</span><h2>Recent trainees</h2></div><span class="subtle-tag">Sample list</span></div>
+        <div class="trainee-row"><span class="avatar pale">TO</span><div><b>Trainee One</b><small>Leadership Fundamentals</small></div><span class="status ongoing">In progress</span></div>
+        <div class="trainee-row"><span class="avatar pale">AT</span><div><b>Trainee Two</b><small>Computer Literacy</small></div><span class="status complete">Completed</span></div>
+        <div class="trainee-row"><span class="avatar pale">MO</span><div><b>Trainee Three</b><small>Workplace Safety</small></div><span class="status open">Enrolled</span></div>
+        <div class="trainee-row"><span class="avatar pale">EU</span><div><b>Trainee Four</b><small>Communication Skills</small></div><span class="status complete">Completed</span></div>
+      </article>
+    </section>
+    <section class="certificate-strip" id="certificates"><div><span class="eyebrow">ACHIEVEMENT RECORDS</span><h2>Certificates and assessments</h2><p class="muted">A future module can record test scores, completion criteria and certificate numbers.</p></div><span class="certificate-symbol">✧</span></section>
+    <footer class="dash-footer">Naval Training Portal · Unofficial demo · 2026</footer>
+  </main>
+</body></html>

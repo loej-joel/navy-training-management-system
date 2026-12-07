@@ -1,0 +1,64 @@
+:root{--navy:#102b3f;--navy2:#183d53;--gold:#c5a66b;--ink:#1d2d39;--muted:#71808b;--line:#e7ebee;--bg:#f4f6f7}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}a{text-decoration:none;color:inherit}.topbar{height:84px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:13px;color:var(--navy);font-size:13px;font-weight:800;letter-spacing:1.3px}.brand img{width:48px;height:48px}.brand small{display:block;color:#87939b;font-size:9px;letter-spacing:1.5px;margin-top:5px}.topbar nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600}.nav-cta{background:var(--navy);color:#fff;padding:12px 21px;border-radius:5px}.hero{max-width:1120px;margin:0 auto;min-height:620px;padding:90px 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:center}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#9a7b43}.hero h1{font-size:56px;line-height:1.08;letter-spacing:-2px;color:var(--navy);margin:20px 0}.hero h1 em{font-style:normal;color:#9a7b43}.hero-copy>p{max-width:500px;color:var(--muted);line-height:1.8;font-size:16px}.button{border:0;display:inline-flex;align-items:center;justify-content:space-between;gap:30px;padding:15px 20px;border-radius:5px;font-size:13px;font-weight:700;cursor:pointer}.primary{background:var(--navy);color:#fff}.hero .button{margin-top:20px}.fine-print{font-size:11px!important;color:#9aa4aa!important;margin-top:22px}.hero-panel{min-height:360px;background:linear-gradient(145deg,#173c52,#0c2537);border-radius:10px;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 22px 55px #102b3f24}.hero-mark{width:145px;height:145px}.panel-rule{height:1px;width:55%;background:#ffffff38;margin:25px}.hero-panel p{font-size:10px;letter-spacing:3px;color:#d3bd91}.hero-panel strong{font-family:Georgia,serif;font-size:25px;font-weight:400}.panel-tag{margin-top:35px;border:1px solid #ffffff50;padding:7px 12px;font-size:9px;letter-spacing:2px;color:#d9dfe2}body>footer{padding:25px 7%;font-size:11px;color:#87939b;border-top:1px solid var(--line)}.auth-page{min-height:100vh;display:grid;place-items:center;padding:35px 18px;background:radial-gradient(circle at 15% 10%,#e7ecef,transparent 35%),#f4f6f7}.back-link{position:absolute;top:28px;left:35px;color:var(--muted);font-size:13px}.auth-card{width:min(100%,420px);padding:42px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 55px #102b3f12}.auth-mark{display:block;width:65px;height:65px;margin:0 auto 20px}.auth-card>.eyebrow,.auth-card h1,.auth-card>.muted{text-align:center;display:block}.auth-card h1{font-size:29px;color:var(--navy);margin:10px 0}.muted{color:var(--muted);font-size:13px;line-height:1.7}.auth-card form{margin-top:30px}.auth-card label{display:block;font-size:12px;font-weight:700;margin:17px 0 8px}.auth-card input{width:100%;padding:14px;border:1px solid #dce2e6;border-radius:5px;font-size:14px;outline:none}.auth-card input:focus{border-color:#9a7b43;box-shadow:0 0 0 3px #c5a66b22}.full{width:100%;margin-top:18px}.demo-credentials{margin-top:22px;padding:13px;background:#f6f7f7;border-radius:5px;color:#65737c;font-size:12px;line-height:1.8}.demo-credentials b{color:var(--navy)}code{color:#8b6d39}.error{color:#b42318;font-size:12px;min-height:15px}.logout-card{text-align:center}.logout-card .button{margin-top:26px}.text-link{display:block;color:#7b6a49;font-size:12px;margin-top:20px}.app-page{background:#f4f6f7;min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:245px;background:#102b3f;color:#fff;padding:28px 18px;display:flex;flex-direction:column}.side-brand{color:white;font-size:11px;letter-spacing:1px}.side-brand img{width:43px;height:43px}.side-brand small{color:#9eabb2}.side-label{font-size:9px;letter-spacing:2px;color:#8295a0;margin:55px 12px 15px}.side-link{display:block;padding:13px 12px;color:#c2cdd2;border-radius:5px;font-size:13px;margin:3px 0}.side-link.active,.side-link:hover{background:#ffffff15;color:#fff}.sidebar-bottom{margin-top:auto;font-size:11px;color:#a7b4bb}.demo-dot{display:inline-block;width:7px;height:7px;background:#d4b779;border-radius:50%;margin-right:7px}.logout-link{margin-top:18px;border-top:1px solid #ffffff20;border-radius:0;padding-top:20px}.main-content{margin-left:245px;padding:38px 4.5%;max-width:1600px}.dash-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.dash-header h1{font-size:30px;color:var(--navy);margin:8px 0 3px}.dash-header .muted{margin:0}.user-chip{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:7px;font-size:11px}.user-chip small{display:block;color:var(--muted);margin-top:4px}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#e8e0d1;color:#715a31;font-weight:800}.notice{display:flex;gap:14px;align-items:center;background:#fff9ed;border:1px solid #efdfbf;padding:13px 16px;border-radius:6px;color:#78643f;font-size:11px;margin-bottom:22px}.notice b{font-size:9px;letter-spacing:1px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.stat-card,.content-card,.certificate-strip{background:#fff;border:1px solid var(--line);border-radius:7px}.stat-card{padding:20px}.stat-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:7px;background:#f2eee6;color:#967b4a}.stat-card p{font-size:11px;color:var(--muted);margin:16px 0 7px}.stat-card strong{font-size:29px;color:var(--navy)}.stat-card small{display:block;font-size:10px;color:#87939b;margin-top:6px}.stat-card small.positive{color:#52836c}.content-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px}.content-card{padding:22px;min-width:0}.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.section-heading h2,.certificate-strip h2{font-size:17px;color:var(--navy);margin:7px 0}.subtle-tag{font-size:9px;color:#8a7652;background:#f5f1e9;padding:6px 9px;border-radius:20px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:11px}th{font-size:9px;letter-spacing:1px;color:#98a2a8;font-weight:700;padding:12px 8px;border-bottom:1px solid var(--line)}td{padding:14px 8px;border-bottom:1px solid #eff1f2;color:#66747d;white-space:nowrap}td b{display:block;color:#263c4a;font-size:11px}td small,.trainee-row small{display:block;color:#9aa4aa;font-size:10px;margin-top:5px}.status{font-size:9px;padding:5px 8px;border-radius:20px}.ongoing{background:#eef3f8;color:#53738e}.open{background:#f8f2e7;color:#9a7b43}.complete{background:#edf5ef;color:#548063}.trainee-row{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid #eff1f2}.trainee-row>div{flex:1}.trainee-row b{font-size:11px;color:#263c4a}.avatar.pale{background:#edf1f2;color:#5e7480;font-size:10px}.certificate-strip{margin-top:20px;padding:22px 25px;display:flex;align-items:center;justify-content:space-between}.certificate-strip p{margin:6px 0 0;font-size:11px}.certificate-symbol{font-size:42px;color:#c5a66b}.dash-footer{text-align:center;color:#9aa4aa;font-size:10px;padding:28px 0 8px}@media(max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}.content-grid{grid-template-columns:1fr}.hero{gap:35px}.hero h1{font-size:45px}}@media(max-width:700px){.topbar{padding:0 5%;height:72px}.brand{font-size:10px}.brand img{width:40px;height:40px}.topbar nav{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:65px 25px;gap:35px}.hero h1{font-size:43px}.hero-panel{min-height:300px}.sidebar{position:static;width:auto;padding:15px 18px;display:block}.side-brand{display:flex}.side-label{display:none}.sidebar>.side-link{display:inline-block;margin-top:12px;padding:9px}.sidebar-bottom{display:flex;align-items:center;gap:8px;margin-top:12px}.logout-link{border:0;margin:0;padding:9px}.main-content{margin:0;padding:25px 16px}.dash-header{align-items:flex-start;gap:12px}.dash-header h1{font-size:25px}.user-chip{font-size:0}.user-chip small{font-size:9px}.stats{gap:10px}.stat-card{padding:14px}.stat-card strong{font-size:25px}.notice{align-items:flex-start;line-height:1.5}.auth-card{padding:30px 24px}.back-link{top:15px;left:18px}.certificate-strip{padding:18px}.certificate-strip h2{font-size:15px}}
+
+/* Background image supplied by the project owner */
+body.landing {
+  background:
+    linear-gradient(110deg, rgba(244,246,247,.96) 0%, rgba(244,246,247,.88) 48%, rgba(16,43,63,.32) 100%),
+    url("../assets/navy-background.jfif") center center / cover fixed no-repeat;
+}
+body.auth-page {
+  background:
+    linear-gradient(rgba(10,31,46,.76), rgba(10,31,46,.76)),
+    url("../assets/navy-background.jfif") center center / cover fixed no-repeat;
+}
+body.app-page {
+  background:
+    linear-gradient(rgba(244,246,247,.94), rgba(244,246,247,.94)),
+    url("../assets/navy-background.jfif") center center / cover fixed no-repeat;
+}
+.topbar { background: rgba(255,255,255,.94); backdrop-filter: blur(8px); }
+
+
+/* Uploaded Nigerian Navy logo */
+.brand img { object-fit: contain; background: #fff; border-radius: 50%; }
+.hero-mark { object-fit: contain; background: #fff; border-radius: 50%; padding: 5px; }
+.auth-mark { object-fit: contain; background: #fff; border-radius: 50%; padding: 3px; }
+
+
+/* FIX: make the supplied background image clearly visible on every page */
+html, body { min-height: 100%; }
+body.landing {
+  background-image:
+    linear-gradient(90deg, rgba(244,246,247,.78) 0%, rgba(244,246,247,.58) 48%, rgba(16,43,63,.18) 100%),
+    url("../assets/navy-background.jfif") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+body.auth-page {
+  background-image:
+    linear-gradient(rgba(10,31,46,.48), rgba(10,31,46,.48)),
+    url("../assets/navy-background.jfif") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+body.app-page {
+  background-image:
+    linear-gradient(rgba(244,246,247,.78), rgba(244,246,247,.78)),
+    url("../assets/navy-background.jfif") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+/* Keep the uploaded emblem visible and contained */
+.brand img, .hero-mark, .auth-mark {
+  display: block !important;
+  object-fit: contain !important;
+  opacity: 1 !important;
+}
+.brand img { background: #fff; border-radius: 50%; }
+.hero-mark, .auth-mark { background: #fff; border-radius: 50%; padding: 4px; }
