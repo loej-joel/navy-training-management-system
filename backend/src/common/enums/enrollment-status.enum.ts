@@ -1,0 +1,7 @@
+export enum EnrollmentStatus {
+  PENDING = 'PENDING',
+  ENROLLED = 'ENROLLED',
+  IN_PROGRESS = 'IN_PROGRESS',
+  COMPLETED = 'COMPLETED',
+  REJECTED = 'REJECTED',
+}
